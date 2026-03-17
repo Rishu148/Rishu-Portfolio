@@ -360,10 +360,10 @@ export default function Hero() {
         style={{ padding: '14px 80px', borderColor: 'var(--border)' }}
       >
         <div className="flex items-center">
-          {['GitHub', 'LinkedIn', 'Twitter', 'Dribbble'].map((s, i, arr) => (
+          {['GitHub', 'LinkedIn'].map((s, i, arr) => (
             <span key={s} className="flex items-center">
               <a
-                href="#"
+                href={s === 'GitHub' ? 'https://github.com/rishu148' : 'https://linkedin.com/in/rishudhaked'} target="_blank" rel="noopener noreferrer"
                 className="text-[10px] tracking-[2px] uppercase no-underline px-4 cursor-none transition-colors duration-200"
                 style={{ color: 'var(--muted)' }}
                 onMouseEnter={(e) => { e.currentTarget.style.color = 'var(--text)' }}
@@ -378,7 +378,7 @@ export default function Hero() {
           ))}
         </div>
         <span className="text-[10px] tracking-[2px] uppercase" style={{ color: 'var(--muted)' }}>
-          © 2025 · rishu.dev
+          © 2026 · rishu.dev
         </span>
       </div>
 
