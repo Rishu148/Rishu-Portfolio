@@ -39,7 +39,7 @@ export const HERO_CODE = [
   { lineNum: 1, tokens: [{ type: 'comment',     value: '// crafting digital experiences' }] },
   { lineNum: 2, tokens: [{ type: 'keyword',     value: 'const' }, { type: 'punctuation', value: ' ' }, { type: 'variable', value: 'dev' }, { type: 'punctuation', value: ' = {' }] },
   { lineNum: 3, tokens: [{ type: 'punctuation', value: '  ' }, { type: 'property', value: 'name' }, { type: 'punctuation', value: ': ' }, { type: 'string', value: '"Rishu"' }, { type: 'punctuation', value: ',' }] },
-  { lineNum: 4, tokens: [{ type: 'punctuation', value: '  ' }, { type: 'property', value: 'stack' }, { type: 'punctuation', value: ': [' }, { type: 'string', value: '"React"' }, { type: 'punctuation', value: ', ' }, { type: 'string', value: '"Node"' }, { type: 'punctuation', value: ', ' }, { type: 'string', value: '"TS"' }, { type: 'punctuation', value: '],' }] },
+  { lineNum: 4, tokens: [{ type: 'punctuation', value: '  ' }, { type: 'property', value: 'stack' }, { type: 'punctuation', value: ': [' }, { type: 'string', value: '"React"' }, { type: 'punctuation', value: ', ' }, { type: 'string', value: '"Node"' }, { type: 'punctuation', value: ', ' }, { type: 'string', value: '"jS"' }, { type: 'punctuation', value: '],' }] },
   { lineNum: 5, tokens: [{ type: 'punctuation', value: '  ' }, { type: 'property', value: 'loves' }, { type: 'punctuation', value: ': ' }, { type: 'string', value: '"clean code"' }, { type: 'punctuation', value: ',' }] },
   { lineNum: 6, tokens: [{ type: 'punctuation', value: '  ' }, { type: 'property', value: 'open' }, { type: 'punctuation', value: ': ' }, { type: 'boolean', value: 'true' }, { type: 'punctuation', value: ',' }] },
   { lineNum: 7, tokens: [{ type: 'punctuation', value: '};' }] },
@@ -136,10 +136,22 @@ export const STACK_ICONS = {
 }
 
 export const SKILL_STATS = [
-  { value: '1+',   label: 'Years Experience'     },
-  { value: '4+',  label: 'Projects Shipped'     },
-  { value: '10+',   label: 'Technologies'         },
-  { value: '100%', label: 'Open Source Friendly' },
+  {
+    value: "1.5", 
+    label: "Year Focused Learning"
+  },
+  {
+    value: "Clean",
+    label: "Component Architecture"
+  },
+  {
+    value: "Modern",
+    label: "UI/UX Layouts"
+  },
+  {
+    value: "100%", 
+    label: "Ready to Deploy"
+  }
 ]
 
 export const SERVICES = [
