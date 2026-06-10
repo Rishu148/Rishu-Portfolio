@@ -81,18 +81,8 @@ export default function Hero() {
         {/* LEFT COLUMN */}
         <div className="flex flex-col justify-center py-12 lg:py-16">
           
-          {/* Status Badge */}
-          <div 
-            className="inline-flex items-center gap-2 rounded-full w-fit mb-7 px-3.5 py-1.5 border animate-[fadeUp_0.6s_ease_0.1s_both]"
-            style={{ borderColor: 'rgba(200,255,0,0.3)', background: 'rgba(200,255,0,0.06)' }}
-          >
-            <span className="inline-block w-[7px] h-[7px] rounded-full animate-[pulseDot_2s_infinite]" style={{ background: 'var(--accent)' }} />
-            <span className="text-[11px] tracking-[2.5px] uppercase font-medium" style={{ color: 'var(--accent)' }}>
-              Available for work
-            </span>
-          </div>
+        
 
-          {/* Title - Fixed weight to match original thin aesthetic */}
           <div
             className="font-display mb-7 tracking-tight flex flex-col gap-1"
             style={{ fontSize: 'clamp(44px, 7.5vw, 110px)', lineHeight: 0.88, color: 'var(--text)' }}
@@ -226,31 +216,7 @@ export default function Hero() {
 
       </div>
 
-      {/* Global Bottom Bar */}
-      <div
-        className="w-full flex items-center justify-between flex-wrap gap-4 border-t py-4 px-6 sm:px-12 md:px-16 lg:px-20 bg-[rgba(0,0,0,0.2)] mt-auto"
-        style={{ borderColor: 'var(--border)' }}
-      >
-        <div className="flex items-center gap-1">
-          {['GitHub', 'LinkedIn'].map((s, i, arr) => (
-            <div key={s} className="flex items-center">
-              <a
-                href={s === 'GitHub' ? 'https://github.com/rishu148' : 'https://linkedin.com/in/rishudhaked'}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-[10px] tracking-[2px] uppercase no-underline px-3 cursor-default md:cursor-none transition-colors duration-200"
-                style={{ color: 'var(--muted)' }}
-                onMouseEnter={(e) => { e.currentTarget.style.color = 'var(--text)' }}
-                onMouseLeave={(e) => { e.currentTarget.style.color = 'var(--muted)' }}
-              >
-                {s}
-              </a>
-              {i < arr.length - 1 && <span className="text-[12px] opacity-20 select-none" style={{ color: 'var(--border)' }}>|</span>}
-            </div>
-          ))}
-        </div>
-        <span className="text-[10px] tracking-[2px] uppercase font-mono" style={{ color: 'var(--muted)' }}>© 2026 · rishu.dev</span>
-      </div>
+    
 
       <style>{`
         @media (max-width: 960px) {
