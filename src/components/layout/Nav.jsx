@@ -75,16 +75,12 @@ export default function Nav() {
           </div>
 
           {/* Right Action Element — Desktop Display */}
-          <div className="hidden md:block">
-            <a
-              href="https://www.linkedin.com/in/rishudhaked/"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="font-display text-[14px] tracking-[2px] text-black rounded-md no-underline cursor-default md:cursor-none inline-block border-none bg-[var(--accent)] hover:-translate-y-0.5 active:scale-[0.98] transition-all duration-200 px-5 py-2.5 hover:shadow-[0_8px_24px_rgba(200,255,0,0.35)]"
-            >
-              HIRE ME
-            </a>
-          </div>
+        <button
+        onClick={() => scrollToSection('contact')}
+        className="font-display text-[14px] tracking-[2px] text-black rounded-md border-none cursor-default md:cursor-none inline-block bg-[var(--accent)] hover:-translate-y-0.5 active:scale-[0.98] transition-all duration-200 px-5 py-2.5 hover:shadow-[0_8px_24px_rgba(200,255,0,0.35)]"
+        >
+          HIRE ME
+        </button>
 
           {/* Mobile Hamburg Trigger Toggle Icon Button */}
           <button
